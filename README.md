@@ -34,4 +34,29 @@ Inspired by the idea of creating accessible technology laboratories, this projec
 The goal is not to replace human intuition or creativity, but to study how AI can interpret complex human concepts and transform them into computational representations.
 
 
+--------------------------------------------------------------------------------------
+## 🛠️ Technologies
+
+- Python
+- Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+- JSON Knowledge Bases
+- Feature Engineering
+- Vector Embeddings
+
+---
+
+## 📌 Current Status
+
+### Phase 1 — Symbolic Knowledge Foundation
+
+✅ Tarot dataset preparation  
+✅ Symbolic knowledge extraction  
+✅ Feature engineering  
+✅ Archetype representation  
+
+### Current Research
+
+🔄 NLP representation and similarity analysis
 

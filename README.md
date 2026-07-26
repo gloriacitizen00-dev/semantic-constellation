@@ -1,7 +1,13 @@
 # semantic-constellation
 Mapping symbolic knowledge through neural representation learning and interactive constellation visualization.
 
+## License
+
+Licensed under the Apache License 2.0.
+
 Copyright (c) 2026 Gloria Martinez
+
+Created in Costa Rica 🇨🇷
 
 The Semantic Constellation
 SkyCortex AI Research Lab
